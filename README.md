@@ -1,16 +1,24 @@
-## Hi there 👋
+# chlebb1337
 
-<!--
-**chlebb1337/chlebb1337** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security, privacy, and automation.
 
-Here are some ideas to get you started:
+I keep personal details off this profile. Technical work belongs in repositories: scope, method, evidence, and limitations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## operating principles
+
+- Keep public identity separate from credentials and private infrastructure.
+- Share reproducible work without exposing other people’s data.
+- Keep security testing within explicitly authorized scope.
+- Make claims that the published work can support.
+
+## interests
+
+Application security · AI tooling · MCP integrations · Windows automation
+
+## public work
+
+No public projects yet. This profile makes no claims about private engagements, clients, or findings.
+
+## contact
+
+Use issues on the relevant repository for public technical discussion. Do not post credentials, personal data, or unpatched vulnerability details in public issues.
