@@ -1,24 +1,13 @@
-# chlebb1337
+<div align="center">
 
-Security, privacy, and automation.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m chlebb"></picture>
 
-I keep personal details off this profile. Technical work belongs in repositories: scope, method, evidence, and limitations.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-## operating principles
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-- Keep public identity separate from credentials and private infrastructure.
-- Share reproducible work without exposing other people’s data.
-- Keep security testing within explicitly authorized scope.
-- Make claims that the published work can support.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="27.254%" alt=""></picture><a href="https://t.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.122%" alt="telegram"></picture></a><a href="https://discord.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="16.552%" alt="discord"></picture></a><a href="https://x.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="10.814%" alt="x"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="27.254%" alt=""></picture>
 
-## interests
+<a href="https://metawka.github.io/expressive-profile/?from=chlebb1337"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
-Application security · AI tooling · MCP integrations · Windows automation
-
-## public work
-
-No public projects yet. This profile makes no claims about private engagements, clients, or findings.
-
-## contact
-
-Use issues on the relevant repository for public technical discussion. Do not post credentials, personal data, or unpatched vulnerability details in public issues.
+</div>
