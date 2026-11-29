@@ -25,19 +25,15 @@
     "stack"
   ],
   "hero": {
-    "greeting": "Hi, I'm",
+    "greeting": "Sup im",
     "name": "",
-    "subtitle": "I build interfaces and small useful tools.",
+    "subtitle": "i building some shit dont mind it",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
       {
         "icon": "location_on",
-        "label": "Earth"
-      },
-      {
-        "icon": "code",
-        "label": "TypeScript · Python"
+        "label": "Poland"
       }
     ]
   },
@@ -46,15 +42,11 @@
     "items": [
       {
         "icon": "person",
-        "label": "Developer and designer"
+        "label": "Developer"
       },
       {
         "icon": "code",
-        "label": "Mostly frontend"
-      },
-      {
-        "icon": "palette",
-        "label": "Into Material Design"
+        "label": "Mostly backend"
       }
     ]
   },
