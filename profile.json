@@ -26,14 +26,18 @@
   ],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "chlebb",
-    "subtitle": "I builds some shit dont mind it",
+    "name": "",
+    "subtitle": "I build interfaces and small useful tools.",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
       {
         "icon": "location_on",
-        "label": "poland"
+        "label": "Earth"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript · Python"
       }
     ]
   },
@@ -42,11 +46,15 @@
     "items": [
       {
         "icon": "person",
-        "label": "Backend dev"
+        "label": "Developer and designer"
       },
       {
         "icon": "code",
-        "label": "Mostly lua"
+        "label": "Mostly frontend"
+      },
+      {
+        "icon": "palette",
+        "label": "Into Material Design"
       }
     ]
   },
@@ -116,16 +124,8 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:telegram",
-        "url": "https://t.me/"
-      },
-      {
         "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "url": "https://discord.com/463299559884587008"
       }
     ],
     "variant": "chip",
