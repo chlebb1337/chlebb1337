@@ -1,9 +1,9 @@
 {
- "key": "5b7fdf36",
+ "key": "1df9d1b5",
  "stars": 0,
- "contributions": 8,
+ "contributions": 7,
  "repos": 1,
- "followers": 1,
+ "followers": 0,
  "languages": [],
  "days": [
   [
@@ -75,7 +75,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 1,
     "day": 28,
     "today": false
    }
@@ -104,9 +104,13 @@
    {
     "c": 0,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
